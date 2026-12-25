@@ -1,16 +1,14 @@
-## Hi there 👋
+# Greetings, I'm Zenith860 🔐
 
-<!--
-**Zenith860/Zenith860** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer who big on gardening
 
-Here are some ideas to get you started:
+> Probably reading docs. Frontend developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** C++, Python, Go & Rust, Python & SQL, R, Rust & WebAssembly
+
+### Quick intro
+
+- 🔭 Currently building a small CLI tool
+- 🌱 Learning Finnish and German
+- ⚡ Loves fermentation
+- 🎯 Interested in type systems and side projects
